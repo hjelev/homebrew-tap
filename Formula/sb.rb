@@ -1,25 +1,25 @@
 class Sb < Formula
   desc "Shell Buddy (sb)"
   homepage "https://github.com/hjelev/sb"
-  version "0.14.2"
+  version "0.14.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hjelev/sb/releases/download/v0.14.2/shell-buddy-aarch64-apple-darwin.tar.xz"
-      sha256 "b979bb4f6c4b23a568afbc4073535979a8b88b708eeb5fd738f5ff55f31cd41d"
+      url "https://github.com/hjelev/sb/releases/download/v0.14.3/shell-buddy-aarch64-apple-darwin.tar.xz"
+      sha256 "764695e5efd25a844119ef3c8af75059087f022020792d496a24a801c497a8fe"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hjelev/sb/releases/download/v0.14.2/shell-buddy-x86_64-apple-darwin.tar.xz"
-      sha256 "1a23b37d6376c772d809051860e12018d8b6d1a081cf70ef265c615b3328b4d6"
+      url "https://github.com/hjelev/sb/releases/download/v0.14.3/shell-buddy-x86_64-apple-darwin.tar.xz"
+      sha256 "e89fc33883bbd7f73cf6f0d99fb9ce1a12c79dceeb2c10c17e1ec0bd16d1a6e7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hjelev/sb/releases/download/v0.14.2/shell-buddy-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8ae701f29946cb9280cd5387cee4d274c0a869798cdc490f27c7d9b9a167c50f"
+      url "https://github.com/hjelev/sb/releases/download/v0.14.3/shell-buddy-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8869c22ae6e8bad04b6e80cf7b0df97fb4918f850a4207fb38f9c7d257d38022"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hjelev/sb/releases/download/v0.14.2/shell-buddy-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f7e33c19532e9d6c6bf5a385a566813c59a7a391b2d8f56cd04c1cdbd4368db4"
+      url "https://github.com/hjelev/sb/releases/download/v0.14.3/shell-buddy-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4b3e44ffd4a09ad4f5f784dda2b0be3d4143170bd5dcdc7f0306fdd0074da15e"
     end
   end
   license "MIT"
