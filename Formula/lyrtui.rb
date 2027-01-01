@@ -1,25 +1,25 @@
 class Lyrtui < Formula
   desc "TUI for Lyrion Music Server"
   homepage "https://github.com/hjelev/lyrtui"
-  version "0.3.2"
+  version "0.3.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hjelev/lyrtui/releases/download/0.3.2/lyrtui-aarch64-apple-darwin.tar.xz"
-      sha256 "628a34268cc9fcd5a653b5944e3f9baecc103496119a4ff6075331f1431a00da"
+      url "https://github.com/hjelev/lyrtui/releases/download/0.3.3/lyrtui-aarch64-apple-darwin.tar.xz"
+      sha256 "4e8fd1ab99447fb1933d43873cce582df6cc7398fc0e462af4b2471b4590aab4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hjelev/lyrtui/releases/download/0.3.2/lyrtui-x86_64-apple-darwin.tar.xz"
-      sha256 "3d676b1e662b4fc8bbbaa5515bbc352ca950b277f69fc3087b161c0dbf50a73d"
+      url "https://github.com/hjelev/lyrtui/releases/download/0.3.3/lyrtui-x86_64-apple-darwin.tar.xz"
+      sha256 "6937882d2ab032a18e904e0f55782962ddd9a7b0d01bfb551d7ecb2977a59091"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hjelev/lyrtui/releases/download/0.3.2/lyrtui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b805d7570a0f67ee13601d47396739a10008621e9825286c8041c7df76597c3f"
+      url "https://github.com/hjelev/lyrtui/releases/download/0.3.3/lyrtui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "867883ecea384c81168de54b772ec7794819c2b77193d8c0118b7447e6beb6fa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hjelev/lyrtui/releases/download/0.3.2/lyrtui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8c03c2cb1366825d191d34caccf4de0506a3ec5685a3cd909c5c238066022067"
+      url "https://github.com/hjelev/lyrtui/releases/download/0.3.3/lyrtui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "77136390249dfb273c3fc05a5de9567369261d689039ea1464b9ec5394e944da"
     end
   end
   license "MIT"
